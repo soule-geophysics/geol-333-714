@@ -271,6 +271,10 @@ The size of the measurement scatter a survey cannot see below: the repeatability
 
 The bell-shaped curve that stacks of repeated measurements approach. Its width is the standard deviation, and it obeys the 68-95-99.7 rule. Course text: OpenIntro Statistics Section 4.1. Video: [Normal distribution](https://www.openintro.org/go?id=video_stat_normal_distribution).
 
+### normal move-out
+
+The extra time a reflection takes to reach a geophone at distance x compared with the reflection time at zero distance, t0. For a flat reflector at depth h1, `T_NMO = √(x² + 4h1²)/V1 − 2h1/V1` (T sub N M O equals the square root of x squared plus four h1 squared, all over V1, minus two h1 over V1). The farther the geophone, the larger the move-out. At the same distance and velocity, a deeper reflector has a smaller move-out, because x² matters less against a larger 4h1². Course text: Burger Section 4.1.4, Eq. 4.5.
+
 ### outlier
 
 A measurement that sits far from the rest of its stack. One is never deleted silently: the
